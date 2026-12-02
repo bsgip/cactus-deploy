@@ -2,7 +2,7 @@
 
 This is the primary deployment repository for the client test harness orchestration platform used for cactus (**CSIP-AUS Compliance Testing for Utility Services**).
 
-It contains the Docker images, PKI tooling, and deployment scripts required to build and operate the Cactus platform on a single host using rootful Podman.
+It contains the Docker images, PKI tooling, and deployment scripts required to build and operate the cactus platform on a single host using rootful Podman.
 
 ## Overview
 
